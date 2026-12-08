@@ -43,6 +43,7 @@ const props = defineProps<{
   voiceUrl?: any;
 }>();
 const innerAudioContext = Taro.createInnerAudioContext()
+innerAudioContext.referrerPolicy = 'origin'
 
 innerAudioContext.onEnded(() => {
   isPlaying.value = false;

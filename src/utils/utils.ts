@@ -1,5 +1,7 @@
 import Taro from "@tarojs/taro";
 
+export const sourceUrl = 'https://static.seedict.com'
+
 export const setItem = (key:string, data: any) => {
   Taro.setStorageSync(key, data)
 }

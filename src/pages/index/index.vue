@@ -23,6 +23,7 @@ import Footer from '@/components/Footer/index.vue';
 import SearchBar from '@/components/SearchBar/index.vue';
 import WordsDeck from '@/components/WordsDeck/index.vue'
 import './index.styl'
+import {sourceUrl} from "@/utils/utils";
 
 
 
@@ -48,7 +49,7 @@ useShareAppMessage((res) => {
   return {
     title: '米时典 SeeDict | 福州话词典',
     path: `/pages/index/index`,
-    imageUrl: 'https://oss.seedict.com/images/miniapp-cover.webp',
+    imageUrl: `${sourceUrl}/images/miniapp-cover.webp`,
   }
 })
 useShareTimeline((res) => {
@@ -59,7 +60,7 @@ useShareTimeline((res) => {
 
   return {
     title: '米时典 SeeDict | 福州话词典',
-    imageUrl: 'https://oss.seedict.com/images/miniapp-cover.webp'
+    imageUrl: `${sourceUrl}/images/miniapp-cover.webp`
   }
 })
 </script>
